@@ -1,0 +1,32 @@
+# Prefect workflow orchestration (v3 with serve/deploy APIs)
+prefect>=3.0.0,<4.0.0
+
+# MinIO client for Python
+minio>=7.1.11
+
+# Load environment variables from .env
+python-dotenv>=1.0.0
+
+# Scheduler (used before, but Prefect-native scheduling should replace it)
+schedule>=1.2.0
+
+# Optional: for API layer (FastAPI) if you plan to expose endpoints later
+fastapi>=0.104.0
+uvicorn>=0.23.0
+
+# Optional: for Spark integration
+pyspark>=3.5.1
+
+# Optional: for OpenSearch integration
+opensearch-py>=2.2.0
+
+# Optional: for ChromaDB vector store
+chromadb>=0.4.0
+
+# Optional: for LangChain + Ollama
+langchain>=0.1.0
+requests>=2.31.0
+
+# Prefect v3 extra dependencies
+griffe<1.0.0
+

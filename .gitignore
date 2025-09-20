@@ -1,0 +1,10 @@
+# Python virtual environment
+venv/
+__pycache__/
+*.pyc
+
+# Optional: IDE / OS files
+*.DS_Store
+.idea/
+.vscode/
+minio

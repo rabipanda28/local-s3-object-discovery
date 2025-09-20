@@ -1,0 +1,42 @@
+[2025-09-14T18:06:47.119+0100] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-09-14T18:06:47.126+0100] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: minio_test_dag.list_minio_buckets scheduled__2023-01-01T00:00:00+00:00 [queued]>
+[2025-09-14T18:06:47.128+0100] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: minio_test_dag.list_minio_buckets scheduled__2023-01-01T00:00:00+00:00 [queued]>
+[2025-09-14T18:06:47.128+0100] {taskinstance.py:2306} INFO - Starting attempt 2 of 2
+[2025-09-14T18:06:47.132+0100] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): list_minio_buckets> on 2023-01-01 00:00:00+00:00
+[2025-09-14T18:06:47.136+0100] {standard_task_runner.py:63} INFO - Started process 58009 to run task
+[2025-09-14T18:06:47.139+0100] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'minio_test_dag', 'list_minio_buckets', 'scheduled__2023-01-01T00:00:00+00:00', '--job-id', '6', '--raw', '--subdir', 'DAGS_FOLDER/minio_test_dag.py', '--cfg-path', '/var/folders/3f/v2l0gv9d2qn55v8wh2ldjv5c0000gn/T/tmpuc4iq9mx']
+[2025-09-14T18:06:47.141+0100] {standard_task_runner.py:91} INFO - Job 6: Subtask list_minio_buckets
+[2025-09-14T18:06:47.158+0100] {task_command.py:426} INFO - Running <TaskInstance: minio_test_dag.list_minio_buckets scheduled__2023-01-01T00:00:00+00:00 [running]> on host mamali-macbook-pro.local
+[2025-09-14T18:06:47.180+0100] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='minio_test_dag' AIRFLOW_CTX_TASK_ID='list_minio_buckets' AIRFLOW_CTX_EXECUTION_DATE='2023-01-01T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='2' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2023-01-01T00:00:00+00:00'
+[2025-09-14T18:06:47.181+0100] {taskinstance.py:430} INFO - ::endgroup::
+[2025-09-14T18:06:47.315+0100] {local_task_job_runner.py:240} INFO - Task exited with return code Negsignal.SIGKILL
+[2025-09-14T18:06:47.321+0100] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-09-14T18:06:47.321+0100] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2025-09-14T19:33:26.360+0100] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-09-14T19:33:26.367+0100] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: minio_test_dag.list_minio_buckets scheduled__2023-01-01T00:00:00+00:00 [queued]>
+[2025-09-14T19:33:26.369+0100] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: minio_test_dag.list_minio_buckets scheduled__2023-01-01T00:00:00+00:00 [queued]>
+[2025-09-14T19:33:26.369+0100] {taskinstance.py:2306} INFO - Starting attempt 2 of 3
+[2025-09-14T19:33:26.373+0100] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): list_minio_buckets> on 2023-01-01 00:00:00+00:00
+[2025-09-14T19:33:26.377+0100] {standard_task_runner.py:63} INFO - Started process 62750 to run task
+[2025-09-14T19:33:26.380+0100] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'minio_test_dag', 'list_minio_buckets', 'scheduled__2023-01-01T00:00:00+00:00', '--job-id', '39', '--raw', '--subdir', 'DAGS_FOLDER/minio_test_dag.py', '--cfg-path', '/var/folders/3f/v2l0gv9d2qn55v8wh2ldjv5c0000gn/T/tmp9668b51m']
+[2025-09-14T19:33:26.381+0100] {standard_task_runner.py:91} INFO - Job 39: Subtask list_minio_buckets
+[2025-09-14T19:33:26.398+0100] {task_command.py:426} INFO - Running <TaskInstance: minio_test_dag.list_minio_buckets scheduled__2023-01-01T00:00:00+00:00 [running]> on host mamali-macbook-pro.local
+[2025-09-14T19:33:26.418+0100] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='minio_test_dag' AIRFLOW_CTX_TASK_ID='list_minio_buckets' AIRFLOW_CTX_EXECUTION_DATE='2023-01-01T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='2' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2023-01-01T00:00:00+00:00'
+[2025-09-14T19:33:26.419+0100] {taskinstance.py:430} INFO - ::endgroup::
+[2025-09-14T19:33:26.597+0100] {local_task_job_runner.py:240} INFO - Task exited with return code Negsignal.SIGKILL
+[2025-09-14T19:33:26.605+0100] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-09-14T19:33:26.605+0100] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2025-09-14T19:35:46.282+0100] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-09-14T19:35:46.289+0100] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: minio_test_dag.list_minio_buckets scheduled__2023-01-01T00:00:00+00:00 [queued]>
+[2025-09-14T19:35:46.291+0100] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: minio_test_dag.list_minio_buckets scheduled__2023-01-01T00:00:00+00:00 [queued]>
+[2025-09-14T19:35:46.291+0100] {taskinstance.py:2306} INFO - Starting attempt 2 of 2
+[2025-09-14T19:35:46.295+0100] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): list_minio_buckets> on 2023-01-01 00:00:00+00:00
+[2025-09-14T19:35:46.299+0100] {standard_task_runner.py:63} INFO - Started process 62911 to run task
+[2025-09-14T19:35:46.301+0100] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'minio_test_dag', 'list_minio_buckets', 'scheduled__2023-01-01T00:00:00+00:00', '--job-id', '37', '--raw', '--subdir', 'DAGS_FOLDER/minio_test_dag.py', '--cfg-path', '/var/folders/3f/v2l0gv9d2qn55v8wh2ldjv5c0000gn/T/tmpym2zj9vl']
+[2025-09-14T19:35:46.303+0100] {standard_task_runner.py:91} INFO - Job 37: Subtask list_minio_buckets
+[2025-09-14T19:35:46.322+0100] {task_command.py:426} INFO - Running <TaskInstance: minio_test_dag.list_minio_buckets scheduled__2023-01-01T00:00:00+00:00 [running]> on host mamali-macbook-pro.local
+[2025-09-14T19:35:46.342+0100] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='minio_test_dag' AIRFLOW_CTX_TASK_ID='list_minio_buckets' AIRFLOW_CTX_EXECUTION_DATE='2023-01-01T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='2' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2023-01-01T00:00:00+00:00'
+[2025-09-14T19:35:46.343+0100] {taskinstance.py:430} INFO - ::endgroup::
+[2025-09-14T19:35:46.518+0100] {local_task_job_runner.py:240} INFO - Task exited with return code Negsignal.SIGKILL
+[2025-09-14T19:35:46.526+0100] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-09-14T19:35:46.526+0100] {local_task_job_runner.py:222} INFO - ::endgroup::
